@@ -1,0 +1,18 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="jobfit_bg" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="#0B1220"/>
+  <rect x="4" y="4" width="56" height="56" rx="16" stroke="url(#jobfit_bg)" stroke-width="2"/>
+
+  <rect x="16" y="23" width="32" height="24" rx="5" stroke="url(#jobfit_bg)" stroke-width="3"/>
+  <path d="M24 23V20C24 18.8954 24.8954 18 26 18H38C39.1046 18 40 18.8954 40 20V23" stroke="url(#jobfit_bg)" stroke-width="3" stroke-linecap="round"/>
+
+  <path d="M32 39V29M32 29L27.8 33.2M32 29L36.2 33.2" stroke="#E2F8F3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <circle cx="45.5" cy="17.5" r="2.5" fill="#A7F3D0"/>
+</svg>

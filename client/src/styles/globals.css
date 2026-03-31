@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap');
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+* {
+  @apply scroll-smooth;
+}
+
+body {
+  @apply bg-ink-950 text-slate-100 font-sans;
+}
+
+/* Premium Typography */
+h1, h2, h3, h4, h5, h6 {
+  @apply font-heading font-bold tracking-tight;
+}
+
+h1 {
+  @apply text-2xl sm:text-3xl md:text-4xl lg:text-5xl;
+}
+
+h2 {
+  @apply text-xl sm:text-2xl md:text-3xl;
+}
+
+h3 {
+  @apply text-lg sm:text-xl;
+}
+
+p {
+  @apply leading-relaxed;
+}
+
+/* Improve link styling */
+a {
+  @apply transition-colors duration-200;
+}
+
+a:hover {
+  @apply text-cyan-300;
+}
+
+/* Glassmorphism */
+.glass {
+  @apply bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl;
+}
+
+.glass-dark {
+  @apply bg-slate-900/40 backdrop-blur-md border border-slate-700/30 rounded-2xl;
+}
+
+/* Gradient button */
+.btn-gradient {
+  @apply bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 transition-all duration-300 text-white font-semibold py-2 px-6 rounded-lg shadow-lg hover:shadow-xl hover:scale-105;
+}
+
+/* Gradient text */
+.text-gradient {
+  @apply bg-gradient-to-r from-cyan-300 via-emerald-300 to-sky-300 bg-clip-text text-transparent;
+  background-size: 200% auto;
+}
+
+.animate-gradient-x {
+  background-size: 200% auto;
+  animation: gradient 8s linear infinite;
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+/* Smooth transitions */
+.transition-smooth {
+  @apply transition-all duration-500 ease-in-out;
+}
+
+/* Premium button hover effects */
+.btn-premium {
+  @apply relative inline-flex items-center gap-2 font-medium tracking-wide transition-all duration-300;
+}
+
+.btn-premium:hover {
+  @apply -translate-y-0.5 shadow-lg;
+}
+
+.btn-premium:active {
+  @apply -translate-y-px;
+}
+
+/* Card hover effects */
+.card-hover {
+  @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-xl;
+}
+
+/* Skeleton loader with shimmer */
+.skeleton {
+  @apply bg-gradient-to-r from-slate-700 via-slate-600 to-slate-700 animate-pulse rounded-lg;
+  background-size: 200% 100%;
+}
+
+.skeleton-shimmer {
+  animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+/* Scrollbar styling - Premium */
+::-webkit-scrollbar {
+  @apply w-2 h-2;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-slate-950;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gradient-to-b from-cyan-500 to-emerald-500 rounded-full hover:from-cyan-400 hover:to-emerald-400 transition-colors;
+}
+
+/* Focus states for accessibility */
+:focus-visible {
+  @apply outline-none ring-2 ring-cyan-400 ring-offset-2 ring-offset-ink-950 rounded;
+}
+
+input:focus-visible,
+button:focus-visible,
+textarea:focus-visible {
+  @apply outline-none ring-2 ring-cyan-400 ring-offset-2 ring-offset-ink-950;
+}
+
+/* Selection styling */
+::selection {
+  @apply bg-cyan-500/20 text-cyan-300;
+}
+
+/* Placeholder styling */
+::placeholder {
+  @apply text-slate-500;
+}
+
+/* Premium form inputs */
+input,
+textarea,
+select {
+  @apply transition-all duration-200;
+}
+
+input:hover,
+textarea:hover,
+select:hover {
+  @apply border-cyan-400/50;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  @apply border-cyan-400 ring-2 ring-cyan-400/20;
+}
+
+/* Responsive spacing improvements */
+@media (max-width: 768px) {
+  body {
+    @apply text-sm;
+  }
+
+  h1 {
+    @apply text-lg;
+  }
+
+  h2 {
+    @apply text-base;
+  }
+}
